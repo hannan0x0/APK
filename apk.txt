@@ -1,0 +1,67 @@
+# YouTube APK (MT Manager Modified)
+
+This repository provides a **modified YouTube APK** edited using **MT Manager**.  
+The APK is hosted via **GitHub Releases** for easy and safe downloading.
+
+---
+
+## 📱 App Information
+- **App Name:** YouTube
+- **APK Type:** Modified (MT Manager)
+- **Platform:** Android
+- **Minimum Android Version:** latest
+- **Status:** Working
+
+---
+
+## ✨ Features
+- Ads removed
+- Background playback
+- No root required
+- Optimized and stable
+- Modified using MT Manager
+
+---
+
+## ⬇️ Download
+Go to the **Releases** section to download the latest APK:
+
+👉 **Releases → Download APK**
+
+(Always download the newest version for best performance and security.)
+
+---
+
+## 📦 Installation Guide
+1. Download the APK from **Releases**
+2. Open the APK file
+3. Allow **Install from unknown sources** if prompted
+4. Install and enjoy
+
+---
+
+## ⚠️ Important Notes
+- This APK is **not** downloaded from the Google Play Store
+- Android may show a security warning — this is normal
+- Uninstall the official YouTube app if installation fails
+
+---
+
+## 🛠 Tools Used
+- MT Manager
+
+---
+
+## ❗ Disclaimer
+This project is for **educational and personal use only**.  
+All rights belong to their respective owners.  
+I am not responsible for any misuse or issues caused by this APK.
+
+---
+
+## ⭐ Support
+If you find this useful:
+- Star ⭐ the repository
+- Share with others
+
+Enjoy! 🚀
